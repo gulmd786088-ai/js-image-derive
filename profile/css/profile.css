@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif !important;
+}
+.navbar{
+    background-image: linear-gradient(#29498d,#6bb8e9);
+}
+.navbar .navbar-brand{
+    font-size: 22px;
+}
+.navbar a{
+    color: #fff !important;
+}
+.btn{
+    background-image: linear-gradient(#29498d,#6bb8e9);
+    border: none !important;
+    width: 230px;
+    box-shadow: none !important;
+    font-size: 22px !important;
+}
+.form-control{
+    box-shadow: none !important;
+    width: 400px !important;
+}
